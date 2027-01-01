@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>از جدول تناوبی تا جهانِ بی‌تناوبِ ما</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Vazirmatn,Tahoma,sans-serif;color:#232849;line-height:2;background:#f4f6ff;overflow-wrap:anywhere}
+main{max-width:720px;margin:auto;padding:0 16px 60px}
+header{text-align:center;padding:36px 0 20px}h1{font-size:clamp(26px,7.5vw,40px);font-weight:900;color:#1b3f9e;line-height:1.7}h1 span{color:#c81e6c}
+nav{display:flex;gap:8px;justify-content:center;margin:12px 0 20px;flex-wrap:wrap}
+button{font:inherit;font-weight:700;border:0;border-radius:30px;padding:7px 22px;background:#e4e8fb;color:#1b3f9e;cursor:pointer}
+button.on,button.main{background:#532aa8;color:#fff}button:disabled{opacity:.45}
+.box,details{background:#fff;border-radius:18px;box-shadow:0 5px 18px #1b3f9e14;margin-bottom:14px}.box{padding:20px}
+details{border-right:8px solid var(--c)}summary{cursor:pointer;padding:14px 16px;font-weight:700;color:var(--c)}details>div{padding:0 18px 18px}
+p{margin-bottom:8px}label{display:block;margin-top:10px;font-weight:700;font-size:14px}
+input,textarea{font:inherit;width:100%;border:2px solid #dbe0f5;border-radius:12px;padding:8px 12px;background:#fff}
+input[type=checkbox],input[type=radio]{width:auto;margin-left:8px}label.row{font-weight:400}
+.post{border-right:8px solid var(--c)}.text{white-space:pre-wrap}img,video{max-width:100%;border-radius:12px;display:block;margin:8px 0}audio{width:100%;margin:8px 0}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}#msg{font-weight:700;text-align:center;color:#c81e6c;margin:10px 0}
+.tg{display:inline-block;background:#229ed9;color:#fff;border-radius:30px;padding:6px 24px;font-weight:700;text-decoration:none;margin-top:8px}
+</style></head><body><main>
+<header><p>انجمن علمی شیمی دانشگاه یزد</p><h1>از جدول تناوبی<br><span>تا جهانِ بی‌تناوبِ ما</span></h1><p>جایی که رنگ‌ها، خاطره‌ها و آدم‌ها به هم پیوند می‌خورند؛ و هر پیوند، داستانی برای گفتن دارد.</p><p><a class="tg" href="https://t.me/Negar_sadeghiann" target="_blank" rel="noopener">تلگرام انجمن</a></p></header>
+<nav id="nav"></nav><div id="msg" role="status"></div><div id="view"></div>
+</main>
+<script>
+/* ===== فقط این دو خط را پر کنید ===== */
+var SUPABASE_URL = "https://mnnmalzvjenpqjrsszrn.supabase.co";
+var SUPABASE_KEY = "sb_publishable_zm_YpJV0WFnbmiInqE6odQ_BroLbUdn";
+/* ===================================== */
+var D = {"S": [{"name": "قاب‌هایی از روزهای دانشجویی 📸", "intro": ["هر عکس، بخشی از یک خاطره‌ست؛", "شاید تصویری از راهروهای دانشکده، کلاس‌ها، آزمایشگاه، دوستان، دورهمی‌ها یا حتی یک لحظه‌ی کاملاً معمولی که برای تو معنای خاصی داره.", "اینجا می‌تونی قاب‌هایی از روزهای دانشجویی‌ات رو با ما به اشتراک بذاری؛ عکس‌هایی که دوست داری بخشی از خاطرات مشترک دانشکده باقی بمونن.", "منتظر دیدن دانشگاه از دریچه‌ی نگاه تو هستیم."], "title": "عنوان یا توضیح عکس (اختیاری)", "text": "توضیح", "file": "عکس‌ها", "accept": "image/*", "color": "#2f6bff"}, {"name": "روایت یک خاطره ✍🏻", "intro": ["بعضی از خاطره‌ها آن‌قدر کوچک‌اند که شاید همان روز فراموششان کنیم؛ اما بعضی‌هایشان سال‌ها بعد هم لبخند به لبمان می‌آورند.", "اینجا می‌تونی یکی از خاطراتت از روزهای دانشگاه رو برامون تعریف کنی؛ یک اتفاق خنده‌دار، یک روز عجیب، یک تجربه‌ی به‌یادموندنی، یک سوتی فراموش‌نشدنی یا حتی لحظه‌ای ساده که هنوز برات ارزشمنده.", "لازم نیست خاطره‌ات طولانی یا خاص باشه؛ فقط کافیه چیزی باشه که دوست داری با بقیه به اشتراک بذاری.", "شاید خاطره‌ی تو، خاطره‌ی مشترک یکی دیگه هم باشه!"], "title": "عنوان خاطره (اختیاری)", "text": "خاطره‌ات", "file": "فایل صوتی", "accept": "audio/*", "color": "#ff7a29"}, {"name": "استعدادهای پنهان 🎨", "intro": ["همه‌ی ما چیزهایی بلدیم که شاید هیچ‌وقت فرصت نکردیم در فضای دانشگاه ازشون حرف بزنیم یا نشونشون بدیم.", "شاید عکاسی کنی، بنویسی، نقاشی بکشی، ساز بزنی، طراحی کنی، کارهای هنری انجام بدی یا مهارتی داشته باشی که کمتر کسی ازش خبر داره.", "اینجا فرصتیه برای اینکه بخشی از دنیای شخصی و هنری‌ات رو با هم‌دانشکده‌ای‌هات به اشتراک بذاری.", "قرار نیست حرفه‌ای باشی؛ فقط کافیه چیزی باشه که دوستش داری و دلت می‌خواد دیده بشه."], "title": "عنوان اثر (اختیاری)", "text": "توضیح کوتاه درباره مهارت", "file": "عکس، ویدئو یا صدای اثر", "accept": "image/*,video/*,audio/*", "color": "#8b4dff"}, {"name": "چند خط برای هم‌دانشکده‌ای‌ها 💌", "intro": ["گاهی یک جمله، یک پیام کوتاه یا چند خط نوشته می‌تونه بیشتر از چیزی که فکر می‌کنیم به دل بشینه.", "اینجا می‌تونی هر حرفی رو که دوست داری با هم‌دانشکده‌ای‌هات به اشتراک بذاری؛ یک آرزوی خوب، یک توصیه، یک تشکر، یک پیام برای ورودی‌های جدید یا حتی حرفی که مدت‌هاست فرصت گفتنش رو پیدا نکردی.", "شاید چند خط از طرف تو، قشنگ‌ترین بخش روز یکی دیگه بشه."], "title": null, "text": "متن تو", "file": null, "accept": null, "color": "#ff4f93"}, {"name": "اعترافات دانشجویی 🤫", "intro": ["هر دانشکده‌ای کلی داستان ناگفته داره؛ از سوتی‌های فراموش‌نشدنی و اتفاق‌های خنده‌دار گرفته تا عادت‌های عجیب و حقیقت‌هایی که شاید کمتر کسی ازشون خبر داشته باشه!", "اینجا می‌تونی یکی از اعترافات دانشجویی‌ات رو با ما به اشتراک بذاری؛ چیزی بامزه، غیرمنتظره یا حتی یک حقیقت کوچیک درباره تجربه‌ی دانشجویی‌ات.", "لازم نیست اسمت رو بنویسی؛ می‌تونی کاملاً ناشناس مشارکت کنی.", "ملاحظات: اعترافات نباید شامل توهین، افشای اطلاعات شخصی یا تخریب افراد دیگه باشن."], "title": null, "text": "اعتراف تو", "file": null, "accept": null, "color": "#c28d00"}, {"name": "از نگاه من به دانشکده 💭", "intro": ["دانشکده فقط جایی برای گذراندن واحدهای درسی نیست؛ ما هرکدوم تجربه‌ای متفاوت از حضور در این فضا داریم.", "اینجا می‌تونی نظرت رو درباره فضای دانشکده، برنامه‌های انجمن علمی، فعالیت‌های دانشجویی و اتفاقاتی که دوست داری در آینده تجربه کنیم، با ما در میون بذاری.", "اگر پیشنهادی برای بهتر شدن فضای دانشکده داری، ایده‌ای برای یک برنامه جدید به ذهنت رسیده یا فکر می‌کنی چیزی نیاز به تغییر داره، خوشحال می‌شیم بشنویم.", "این بخش فرصتیه برای شنیدن صدای دانشجوها، از نگاه خود دانشجوها."], "title": null, "text": "پیشنهاد، انتقاد یا ایده", "file": null, "accept": null, "color": "#00a8a0"}, {"name": "آزادانه‌تر از همیشه ✨", "intro": ["شاید چیزی برای گفتن یا به‌اشتراک‌گذاشتن داشته باشی که در هیچ‌کدوم از بخش‌های قبلی جا نگرفته.", "یک متن کوتاه، یک شعر، یک عکس، یک ویدئو، یک ایده، یک تجربه یا هر چیزی که دوست داری بخشی از روایت دانشجویی ما باشه.", "اینجا محدود به موضوع خاصی نیستی؛ هر چیزی که فکر می‌کنی ارزش به‌اشتراک‌گذاشتن داره، می‌تونه جای خودش رو داشته باشه.", "این بخش برای هر چیزیه که دلت می‌خواد، اما جایی براش پیدا نکردی."], "title": "عنوان (اختیاری)", "text": "متن", "file": "عکس، ویدئو یا فایل", "accept": "image/*,video/*,audio/*,application/pdf", "color": "#22a04b"}, {"name": "پرسش‌های بی‌پاسخ؟ 🎤", "intro": ["همیشه سؤال‌هایی هست که شاید فرصت پرسیدنشون رو پیدا نکرده باشیم؛ درباره دانشکده، رشته شیمی، تجربه‌های دانشگاهی، انجمن علمی یا حتی مسیرهایی که پیش رومونه.", "اینجا می‌تونی سؤال‌هات رو مطرح کنی؛ هر چیزی که دوست داری جوابش رو از دانشجوهای ترم‌بالا، اعضای انجمن یا در صورت نیاز استادها بشنوی.", "فرقی نمی‌کنه سؤالت جدی باشه، کنجکاوانه باشه یا حتی کمی غیرمعمول؛ اینجا جایی برای پرسیدن و شنیدنه."], "title": null, "text": "سؤال‌هایت (چند سؤال هم می‌شود)", "file": null, "accept": null, "color": "#2f6bff"}], "AUD": ["دانشجوهای ترم‌بالا", "انجمن علمی", "استادها", "سایر اعضای دانشکده"], "PUB": ["با نام خودم منتشر شود.", "بدون ذکر نام منتشر شود.", "فقط در اختیار انجمن باشد و منتشر نشود."], "INTRO": ["هر ترم، فقط مجموعه‌ای از کلاس‌ها، امتحان‌ها، جزوه‌ها و ساعت‌های حضور در آزمایشگاه نیست؛ گاهی پشت همین روزهای معمولی، خاطره‌هایی شکل می‌گیرن که تا مدت‌ها باهامون می‌مونن.", "آدم‌هایی که می‌شناسیم، اتفاق‌هایی که تجربه می‌کنیم، لحظه‌هایی که می‌خندیم، روزهایی که خسته می‌شیم و حتی چیزهایی که هیچ‌وقت فرصت نکردیم درباره‌شون حرف بزنیم.", "این بار می‌خوایم کمی از فضای همیشگی درس و دانشگاه فاصله بگیریم و از زاویه‌ای متفاوت به روزهای دانشجویی‌مون نگاه کنیم.", "از عکس‌ها و خاطره‌ها گرفته تا استعدادها، علایق، تجربه‌ها و حرف‌هایی که دوست داریم با هم‌دانشکده‌ای‌هامون به اشتراک بذاریم.", "شاید یک عکس ساده، یادآور یک روز فراموش‌نشدنی باشه؛ شاید یک خاطره، لبخندی به لب کسی بیاره؛ و شاید استعدادی که تا امروز پنهان مونده، فرصتی برای دیده‌شدن پیدا کنه.", "این بار نوبت ماست که روایتگر بخشی از روزهای دانشجویی‌مون باشیم."], "CONSENT": "تأیید می‌کنم محتوای ارسالی متعلق به من است یا اجازه لازم برای ارسال و انتشار آن را دارم. همچنین در صورت حضور افراد دیگر در عکس‌ها یا ویدئوها، رضایت آن‌ها برای انتشار را جلب کرده‌ام.", "NOTE": "توضیح: اطلاعات تماس صرفاً برای هماهنگی یا کسب اجازه بیشتر استفاده می‌شود و بدون اجازه دانشجو منتشر نخواهد شد."};
+var token = null, view = document.getElementById("view"), msg = document.getElementById("msg");
+
+function el(tag, parent, text, attrs) {
+  var e = document.createElement(tag);
+  if (text) e.textContent = text;
+  for (var k in attrs || {}) e.setAttribute(k, attrs[k]);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function api(path, opt) {
+  opt = opt || {};
+  if (!SUPABASE_URL || !SUPABASE_KEY) return Promise.reject(new Error("سایت هنوز به پایگاه داده وصل نشده است."));
+  var h = { apikey: SUPABASE_KEY, Authorization: "Bearer " + (token || SUPABASE_KEY) };
+  for (var k in opt.headers || {}) h[k] = opt.headers[k];
+  var body = opt.body;
+  if (opt.json) { h["Content-Type"] = "application/json"; body = JSON.stringify(opt.json); }
+  return fetch(SUPABASE_URL.replace(/\/+$/, "") + path, { method: opt.method || "GET", headers: h, body: body }).then(function (r) {
+    return r.text().then(function (s) {
+      if (!r.ok) throw new Error("خطا (" + r.status + "): " + s.slice(0, 200));
+      return s ? JSON.parse(s) : null;
+    });
+  });
+}
+function fail(e) { msg.textContent = e.message; }
+
+function showFiles(box, files) {
+  (files || []).forEach(function (path) {
+    var holder = el("div", box);
+    api("/storage/v1/object/sign/uploads/" + encodeURIComponent(path), { method: "POST", json: { expiresIn: 3600 } }).then(function (r) {
+      var url = SUPABASE_URL.replace(/\/+$/, "") + "/storage/v1" + r.signedURL;
+      var ext = path.split(".").pop().toLowerCase();
+      if (/^(jpg|jpeg|png|webp|gif)$/.test(ext)) el("img", holder, "", { src: url, alt: "" });
+      else if (/^(mp4|mov)$/.test(ext)) el("video", holder, "", { src: url, controls: "" });
+      else if (/^(mp3|m4a|ogg|wav|aac|webm|opus)$/.test(ext)) el("audio", holder, "", { src: url, controls: "" });
+      else el("a", holder, "دیدن فایل", { href: url, target: "_blank", rel: "noopener" });
+    }).catch(function () { holder.textContent = "فایل بارگذاری نشد."; });
+  });
+}
+function card(x) {
+  var s = D.S[x.section - 1];
+  var box = el("div", view, "", { class: "box post" });
+  box.style.setProperty("--c", s.color);
+  el("b", box, s.name).style.color = s.color;
+  if (x.title) el("h3", box, x.title);
+  if (x.body) el("p", box, x.body, { class: "text" });
+  showFiles(box, x.files);
+  return box;
+}
+
+/* ---------- دیوار عمومی ---------- */
+function wall() {
+  api("/rest/v1/public_posts?select=*&order=created_at.desc&limit=200").then(function (list) {
+    if (!list.length) el("div", view, "هنوز مطلبی منتشر نشده است.", { class: "box" });
+    list.forEach(function (x) { el("p", card(x), "— " + (x.author || "ناشناس")); });
+  }).catch(fail);
+}
+
+/* ---------- فرم ---------- */
+function field(parent, label, tag, attrs) { el("label", parent, label); return el(tag || "input", parent, "", attrs); }
+function check(parent, label, type, name) {
+  var l = el("label", parent, "", { class: "row" });
+  var i = el("input", l, "", { type: type, name: name || "" });
+  l.appendChild(document.createTextNode(label));
+  return i;
+}
+function shrink(file) {
+  /* عکس کوچک می‌شود و اطلاعات پنهان آن (مثل مکان) حذف می‌شود */
+  if (!/^image\/(jpeg|png|webp)$/.test(file.type)) return Promise.resolve(file);
+  return createImageBitmap(file).then(function (im) {
+    var k = Math.min(1, 1600 / Math.max(im.width, im.height)), c = document.createElement("canvas");
+    c.width = Math.round(im.width * k); c.height = Math.round(im.height * k);
+    var g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(im, 0, 0, c.width, c.height);
+    return new Promise(function (ok, no) { c.toBlob(function (b) { b ? ok(b) : no(new Error("عکس خوانده نشد.")); }, "image/jpeg", 0.85); });
+  });
+}
+function upload(file) {
+  return shrink(file).then(function (b) {
+    var ext = b === file ? (file.name.split(".").pop() || "bin").toLowerCase().replace(/[^a-z0-9]/g, "") : "jpg";
+    var path = Date.now() + "-" + Array.from(crypto.getRandomValues(new Uint32Array(3))).join("") + "." + ext;
+    return api("/storage/v1/object/uploads/" + path, { method: "POST", body: b, headers: { "Content-Type": b.type } }).then(function () { return path; });
+  });
+}
+function formPage() {
+  var intro = el("div", view, "", { class: "box" });
+  D.INTRO.forEach(function (p) { el("p", intro, p); });
+  el("p", view, "همه‌ی بخش‌ها اختیاری‌اند؛ هر کدام را که دوست داری پر کن.");
+  var form = el("form", view);
+  var parts = D.S.map(function (s, i) {
+    var d = el("details", form); d.style.setProperty("--c", s.color);
+    el("summary", d, s.name);
+    var b = el("div", d), p = { s: s };
+    s.intro.forEach(function (x) { el("p", b, x); });
+    if (s.title) p.title = field(b, s.title, "input", { maxlength: 200 });
+    p.body = field(b, s.text, "textarea", { rows: 5, maxlength: 5000 });
+    if (s.file) p.file = field(b, s.file + " (حداکثر ۵ فایل، هر کدام تا ۲۰ مگابایت)", "input", { type: "file", multiple: "", accept: s.accept });
+    if (i === 7) { el("label", b, "مخاطب سؤال (اختیاری)"); p.aud = D.AUD.map(function (a) { var c = check(b, a, "checkbox"); c.value = a; return c; }); }
+    p.anon = check(b, "این بخش ناشناس منتشر شود", "checkbox");
+    return p;
+  });
+  var me = el("div", form, "", { class: "box" });
+  el("b", me, "درباره‌ی تو (همه اختیاری)");
+  var first = field(me, "نام", "input", { maxlength: 60 }), last = field(me, "نام خانوادگی", "input", { maxlength: 60 }),
+      year = field(me, "ورودی", "input", { maxlength: 20 }), social = field(me, "آیدی تلگرام یا اینستاگرام", "input", { maxlength: 100 }),
+      phone = field(me, "شماره تماس", "input", { maxlength: 20, type: "tel" });
+  el("p", me, D.NOTE);
+  el("label", me, "نحوه انتشار");
+  var pubs = D.PUB.map(function (x) { var r = check(me, x, "radio", "pub"); r.required = true; return r; });
+  var ok = check(me, D.CONSENT, "checkbox"); ok.required = true;
+  var send = el("button", form, "ارسال", { class: "main", type: "submit" });
+  var done = {};
+  form.onsubmit = function (ev) {
+    ev.preventDefault(); msg.textContent = "";
+    var publish = ["name", "anon", "private"][pubs.findIndex(function (r) { return r.checked; })];
+    var filled = parts.map(function (p, i) { p.n = i + 1; p.files = p.file ? Array.from(p.file.files) : []; return p; })
+      .filter(function (p) { return !done[p.n] && (p.body.value.trim() || p.files.length || (p.title && p.title.value.trim())); });
+    if (!filled.length) { msg.textContent = "حداقل یکی از بخش‌ها را پر کن."; msg.scrollIntoView(); return; }
+    if (filled.some(function (p) { return p.files.length > 5 || p.files.some(function (f) { return f.size > 20971520 && !/^image\//.test(f.type); }); })) {
+      msg.textContent = "تعداد یا حجم فایل‌ها بیشتر از حد مجاز است."; msg.scrollIntoView(); return;
+    }
+    send.disabled = true; send.textContent = "در حال ارسال…";
+    filled.reduce(function (chain, p) {
+      return chain.then(function () { return Promise.all(p.files.map(upload)); }).then(function (paths) {
+        return api("/rest/v1/submissions", { method: "POST", headers: { Prefer: "return=minimal" }, json: {
+          section: p.n, title: p.title ? p.title.value.trim() : "", body: p.body.value.trim(), files: paths,
+          audience: p.aud ? p.aud.filter(function (c) { return c.checked; }).map(function (c) { return c.value; }).join("، ") : "",
+          first_name: first.value.trim(), last_name: last.value.trim(), entry_year: year.value.trim(), social: social.value.trim(), phone: phone.value.trim(),
+          publish: publish === "name" && p.anon.checked ? "anon" : publish } });
+      }).then(function () { done[p.n] = true; });
+    }, Promise.resolve()).then(function () {
+      view.textContent = ""; msg.textContent = "رسید! ممنون. بعد از بررسی انجمن نمایش داده می‌شود."; scrollTo(0, 0);
+    }).catch(function (e) { send.disabled = false; send.textContent = "ارسال"; fail(e); msg.scrollIntoView(); });
+  };
+}
+
+/* ---------- مدیریت (آدرس سایت + #admin) ---------- */
+function admin(tab) {
+  view.textContent = ""; msg.textContent = "";
+  if (!token) {
+    var f = el("form", view, "", { class: "box" });
+    var em = field(f, "ایمیل مدیر", "input", { type: "email", required: "" }), pw = field(f, "رمز", "input", { type: "password", required: "" });
+    el("button", f, "ورود", { class: "main" });
+    f.onsubmit = function (ev) {
+      ev.preventDefault();
+      api("/auth/v1/token?grant_type=password", { method: "POST", json: { email: em.value, password: pw.value } })
+        .then(function (r) { token = r.access_token; admin("pending"); }).catch(fail);
+    };
+    return;
+  }
+  var bar = el("div", view, "", { class: "acts" });
+  [["pending", "در انتظار"], ["approved", "تأییدشده"], ["rejected", "ردشده"]].forEach(function (s) {
+    el("button", bar, s[1], { class: s[0] === tab ? "on" : "" }).onclick = function () { admin(s[0]); };
+  });
+  api("/rest/v1/submissions?select=*&order=created_at.desc&limit=200&status=eq." + tab).then(function (list) {
+    if (!list.length) el("p", view, "موردی نیست.");
+    list.forEach(function (x) {
+      var box = card(x);
+      el("p", box, "نحوه انتشار: " + D.PUB[["name", "anon", "private"].indexOf(x.publish)]);
+      var info = [[x.first_name, x.last_name].filter(Boolean).join(" "), x.entry_year, x.social, x.phone, x.audience].filter(Boolean).join(" | ");
+      if (info) el("p", box, info);
+      var acts = el("div", box, "", { class: "acts" });
+      function act(label, fn) { var b = el("button", acts, label); b.onclick = function () { b.disabled = true; fn().then(function () { admin(tab); }).catch(fail); }; return b; }
+      function set(status) { return api("/rest/v1/submissions?id=eq." + x.id, { method: "PATCH", json: { status: status } }); }
+      if (tab !== "approved" && x.publish !== "private") act("تأیید و نمایش", function () { return set("approved"); });
+      if (tab !== "rejected") act(tab === "approved" ? "برداشتن از سایت" : "رد", function () { return set("rejected"); });
+      act("حذف کامل", function () {
+        if (!confirm("برای همیشه حذف شود؟")) return Promise.resolve();
+        var files = x.files.length ? api("/storage/v1/object/uploads", { method: "DELETE", json: { prefixes: x.files } }) : Promise.resolve();
+        return files.then(function () { return api("/rest/v1/submissions?id=eq." + x.id, { method: "DELETE" }); });
+      });
+    });
+  }).catch(fail);
+}
+
+var nav = document.getElementById("nav");
+function go(name) {
+  view.textContent = ""; msg.textContent = "";
+  Array.from(nav.children).forEach(function (b) { b.className = b.dataset.p === name ? "on" : ""; });
+  name === "form" ? formPage() : wall();
+}
+if (location.hash === "#admin") admin("pending");
+else {
+  [["wall", "گالری"], ["form", "مشارکت می‌کنم"]].forEach(function (x) { el("button", nav, x[1], { "data-p": x[0] }).onclick = function () { go(x[0]); }; });
+  go("form");
+}
+window.onhashchange = function () { location.reload(); };
+</script></body></html>
